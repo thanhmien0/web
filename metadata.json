@@ -1,0 +1,8 @@
+{
+  "name": "TechCam - Digital Electronics Store",
+  "description": "A comprehensive e-commerce platform for computer hardware and professional camera equipment, featuring AI-powered search, real-time cart management, and a robust admin dashboard.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
